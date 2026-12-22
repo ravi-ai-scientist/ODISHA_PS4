@@ -1,0 +1,10 @@
+# challenge data and outputs never go in the repo (NDA)
+*.csv
+*.parquet
+*.xlsx
+data/
+predictions/
+models/
+.ipynb_checkpoints/
+__pycache__/
+.env
